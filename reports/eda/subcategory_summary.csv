@@ -1,0 +1,18 @@
+category,sub_category,transaction_lines,units_sold,total_sales,total_profit
+Technology,Phones,889,3289,330007.054,44515.7306
+Furniture,Chairs,617,2356,328449.103,26590.1663
+Office Supplies,Storage,846,3158,223843.608,21278.8264
+Furniture,Tables,319,1241,206965.532,-17725.4811
+Office Supplies,Binders,1523,5974,203412.733,30221.7633
+Technology,Machines,115,440,189238.631,3384.7569
+Technology,Accessories,775,2976,167380.318,41936.6357
+Technology,Copiers,68,234,149528.03,55617.8249
+Furniture,Bookcases,228,868,114879.9963,-3472.556
+Office Supplies,Appliances,466,1729,107532.16100000001,18138.005400000002
+Furniture,Furnishings,957,3563,91705.164,13059.1436
+Office Supplies,Paper,1370,5178,78479.206,34053.5693
+Office Supplies,Supplies,190,647,46673.538,-1189.0995
+Office Supplies,Art,796,3000,27118.792,6527.787
+Office Supplies,Envelopes,254,906,16476.402,6964.1767
+Office Supplies,Labels,364,1400,12486.312,5546.254
+Office Supplies,Fasteners,217,914,3024.28,949.5182

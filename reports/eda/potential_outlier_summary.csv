@@ -1,0 +1,5 @@
+column,lower_iqr_bound,upper_iqr_bound,potential_outlier_count
+sales,-271.71000000000004,498.93,1167
+quantity,-2.5,9.5,170
+discount,-0.30000000000000004,0.5,856
+profit,-39.724125,70.816875,1881

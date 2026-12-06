@@ -1,0 +1,15 @@
+DimDate =
+VAR FirstDate =
+    MINX ( ALL ( retail_sales ), retail_sales[order_date] )
+VAR LastDate =
+    MAXX ( ALL ( retail_sales ), retail_sales[order_date] )
+RETURN
+    ADDCOLUMNS (
+        CALENDAR ( FirstDate, LastDate ),
+        "Year", YEAR ( [Date] ),
+        "Quarter", "Q" & FORMAT ( [Date], "Q" ),
+        "Month Number", MONTH ( [Date] ),
+        "Month", FORMAT ( [Date], "MMM" ),
+        "Year Month", FORMAT ( [Date], "YYYY-MM" ),
+        "Year Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] )
+    )

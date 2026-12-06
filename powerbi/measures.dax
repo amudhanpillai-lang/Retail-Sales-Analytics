@@ -1,0 +1,89 @@
+Total Sales =
+SUM ( retail_sales[sales] )
+
+Total Profit =
+SUM ( retail_sales[profit] )
+
+Profit Margin % =
+DIVIDE ( [Total Profit], [Total Sales] )
+
+Total Orders =
+DISTINCTCOUNT ( retail_sales[order_id] )
+
+Total Customers =
+DISTINCTCOUNT ( retail_sales[customer_id] )
+
+Units Sold =
+SUM ( retail_sales[quantity] )
+
+Average Discount % =
+AVERAGE ( retail_sales[discount] )
+
+Average Order Value =
+AVERAGEX (
+    VALUES ( retail_sales[order_id] ),
+    CALCULATE ( [Total Sales] )
+)
+
+Sales Previous Year =
+CALCULATE (
+    [Total Sales],
+    SAMEPERIODLASTYEAR ( DimDate[Date] )
+)
+
+Sales YoY Change =
+[Total Sales] - [Sales Previous Year]
+
+Sales YoY Growth % =
+DIVIDE ( [Sales YoY Change], [Sales Previous Year] )
+
+Sales Previous Month =
+CALCULATE (
+    [Total Sales],
+    DATEADD ( DimDate[Date], -1, MONTH )
+)
+
+Sales MoM Change =
+[Total Sales] - [Sales Previous Month]
+
+Sales MoM Growth % =
+DIVIDE ( [Sales MoM Change], [Sales Previous Month] )
+
+Profit Previous Year =
+CALCULATE (
+    [Total Profit],
+    SAMEPERIODLASTYEAR ( DimDate[Date] )
+)
+
+Profit YoY Growth % =
+DIVIDE (
+    [Total Profit] - [Profit Previous Year],
+    [Profit Previous Year]
+)
+
+Product Sales Rank =
+RANKX (
+    ALLSELECTED ( retail_sales[product_name] ),
+    [Total Sales],
+    ,
+    DESC,
+    DENSE
+)
+
+Product Profit Rank =
+RANKX (
+    ALLSELECTED ( retail_sales[product_name] ),
+    [Total Profit],
+    ,
+    DESC,
+    DENSE
+)
+
+Loss Making Sales =
+CALCULATE (
+    [Total Sales],
+    FILTER (
+        VALUES ( retail_sales[product_name] ),
+        CALCULATE ( [Total Profit] ) < 0
+    )
+)

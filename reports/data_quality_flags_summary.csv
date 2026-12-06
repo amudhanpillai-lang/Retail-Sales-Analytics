@@ -1,0 +1,15 @@
+,flagged_records,percentage
+negative_profit,1871,18.721232739643785
+missing_order_id,0,0.0
+missing_order_date,0,0.0
+missing_ship_date,0,0.0
+missing_sales,0,0.0
+missing_customer_id,0,0.0
+missing_quantity,0,0.0
+missing_profit,0,0.0
+zero_sales,0,0.0
+negative_sales,0,0.0
+invalid_quantity,0,0.0
+invalid_discount,0,0.0
+ship_before_order,0,0.0
+negative_shipping_days,0,0.0
